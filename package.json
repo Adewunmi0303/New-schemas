@@ -1,0 +1,17 @@
+{
+  "name": "new-schemas",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "code with Adewunmi & Pascal",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "mongoose": "^8.17.1"
+  }
+}
